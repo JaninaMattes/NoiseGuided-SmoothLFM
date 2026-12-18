@@ -11,7 +11,7 @@ dependencies = []
 dev = [
     "torch==2.5.1",
     "torchvision==0.20.1",
-    "lightning==2.5.0",
+    "lightning==2.6.6",
     "hydra-core==1.3.2",
     "omegaconf==2.3.0",
     "einops==0.8.0",
